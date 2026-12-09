@@ -6,14 +6,14 @@ warhawks team
 
 # Integrantes
 - Sebastian Lugo (@sebastianlugo635-design) (Capitán) [Capitán / Líder Técnico]
-- kleiberth andrade (@ff33563629) [Verificador / QA (Pruebas)]
+- kleiberth andrade (@ff33563629-maker) [Verificador / QA (Pruebas)]
 - osmar robles (@roblesosmar008-alt) [Seguridad / Auditor]
 - isaac timaure (@isaackaarl) [Programador Full-Stack]
 - samuel parra (@samupspg) [Arquitecto de Software]
 - frank rodriguez (@frankrodriguez0081-cmyk) [Seguridad / Auditor]
 - andres gonzales (@4ndressgonza01-dev) [Programador Frontend]
 - renyer gallardo (@reinyer78-png) [Programador Backend]
-- romer moreno (@romerjose2008-bot) [Base de Datos / DevOps]
+- romer moreno (@romerjosem2008-bot) [Base de Datos / DevOps]
 
 # Descripción del Proyecto
 una cuidad devastada por una guerra mundial queda dividida y crea conflictos entré dos bandos
