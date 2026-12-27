@@ -1,22 +1,22 @@
 # Nombre del Proyecto
-war city
+la venganza del frutero
 
 # Nombre del Equipo
 warhawks team
 
 # Integrantes
 - Sebastian Lugo (@sebastianlugo635-design) (Capitán) [Capitán / Líder Técnico]
-- kleiberth andrade (@ff33563629-maker) [Verificador / QA (Pruebas)]
-- osmar robles (@roblesosmar008-alt) [Seguridad / Auditor]
+- kleiberth andrade (@ff33563629-maker) [Programador Full-Stack]
+- osmar robles (@roblesosmar008-alt) [Programador Full-Stack]
 - isaac timaure (@isaackaarl) [Programador Full-Stack]
-- samuel parra (@samupspg) [Arquitecto de Software]
-- frank rodriguez (@frankrodriguez0081-cmyk) [Seguridad / Auditor]
-- andres gonzales (@4ndressgonza01-dev) [Programador Frontend]
-- renyer gallardo (@reinyer78-png) [Programador Backend]
-- romer moreno (@romerjosem2008-bot) [Base de Datos / DevOps]
+- samuel parra (@samupspg) [Programador Full-Stack]
+- frank rodriguez (@frankrodriguez0081-cmyk) [Programador Full-Stack]
+- andres gonzales (@4ndressgonza01-dev) [Programador Full-Stack]
+- renyer gallardo (@reinyer78-png) [Programador Full-Stack]
+- romer moreno (@romerjosem2008-bot) [Programador Full-Stack]
 
 # Descripción del Proyecto
-una cuidad devastada por una guerra mundial queda dividida y crea conflictos entré dos bandos
+lo que parecía una cocina tranquila se convirtió en una lucha por sobrevivir a los grandes jefes
 
 # Despliegue
 - **Repositorio oficial:** https://github.com/UPTPC/olimpiadas-programacion-juegos-2-warhawks-team
